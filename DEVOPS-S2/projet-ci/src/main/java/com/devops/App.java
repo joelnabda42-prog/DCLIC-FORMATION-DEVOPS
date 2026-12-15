@@ -1,6 +1,7 @@
 
 package com.devops;
 
+// Projet CI : test du declenchement automatique Jenkins
 public class App {
 
     public int additionner(int a, int b) {
