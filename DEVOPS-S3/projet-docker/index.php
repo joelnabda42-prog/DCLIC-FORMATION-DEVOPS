@@ -1,0 +1,1 @@
+<!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8"><title>AgroAlert Docker</title></head><body><h1>Bienvenue sur mon application PHP !</h1><p>Mon application fonctionne dans un conteneur Docker.</p><p>Activite S3 - Formation DevOps</p><p>Version : 1.1.0</p><p>Mise a jour : nouvelle version disponible.</p></body></html>

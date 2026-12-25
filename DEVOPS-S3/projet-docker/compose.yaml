@@ -1,0 +1,7 @@
+﻿services:
+  agroalert:
+    image: isska/agroalert-php:${APP_VERSION}
+    container_name: ${APP_NAME}
+    ports:
+      - "${APP_PORT}:80"
+    restart: unless-stopped
